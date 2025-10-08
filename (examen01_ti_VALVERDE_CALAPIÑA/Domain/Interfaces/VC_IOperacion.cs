@@ -5,6 +5,8 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace _examen01_ti_VALVERDE_CALAPIÑA.Domain.Interfaces;
-internal interface VC_IOperacion
+public interface VC_IOperacion
 {
+    string Operar(string a, string b);
+
 }

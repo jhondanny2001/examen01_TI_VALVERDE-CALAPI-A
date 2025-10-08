@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\application\\services\\vc_validadorentrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\application\\services\\vc_validadorentrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\application\\services\\vc_calculadoraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\application\\services\\vc_calculadoraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\infrastructure\\operaciones\\vc_resta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\infrastructure\\operaciones\\vc_resta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\domain\\interfaces\\vc_ioperacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\domain\\interfaces\\vc_ioperacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\infrastructure\\operaciones\\vc_suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\infrastructure\\operaciones\\vc_suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}|(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:(examen01_ti_valverde_calapi\u00F1a\\(examen01_ti_valverde_calapi\u00F1a.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FCDF8C3C-0663-402E-AE7A-A29BA318B859}|examen01_ti_VALVERDE_CALAPI\u00D1A\\examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|c:\\users\\jhond\\onedrive\\desktop\\programacion web\\examen01_ti_valverde_calapi\u00F1a\\examen01_ti_valverde_calapi\u00F1a\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FCDF8C3C-0663-402E-AE7A-A29BA318B859}|examen01_ti_VALVERDE_CALAPI\u00D1A\\examen01_ti_VALVERDE_CALAPI\u00D1A.csproj|solutionrelative:examen01_ti_valverde_calapi\u00F1a\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,30 +38,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VC_CalculadoraService.cs",
-              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
-              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
-              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
-              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "VC_ValidadorEntrada.cs",
+              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_ValidadorEntrada.cs",
+              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_ValidadorEntrada.cs",
+              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_ValidadorEntrada.cs",
+              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_ValidadorEntrada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T16:00:03.472Z",
+              "WhenOpened": "2025-10-08T16:22:40.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
+              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
+              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
+              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:37:43.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "VC_IOperacion.cs",
               "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Domain\\Interfaces\\VC_IOperacion.cs",
               "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Domain\\Interfaces\\VC_IOperacion.cs",
               "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Domain\\Interfaces\\VC_IOperacion.cs",
               "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Domain\\Interfaces\\VC_IOperacion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T15:42:07.598Z",
               "EditorCaption": ""
@@ -61,6 +82,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "VC_Resta.cs",
+              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Resta.cs",
+              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Resta.cs",
+              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Resta.cs",
+              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Resta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:10:31.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VC_CalculadoraService.cs",
+              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
+              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
+              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
+              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Application\\Services\\VC_CalculadoraService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:00:03.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VC_Suma.cs",
+              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Suma.cs",
+              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Suma.cs",
+              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Suma.cs",
+              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Infrastructure\\Operaciones\\VC_Suma.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA0wAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:10:17.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj",
               "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj",
               "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj",
@@ -68,31 +128,8 @@
               "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-08T15:38:03.458Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
-              "RelativeDocumentMoniker": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
-              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
-              "RelativeToolTip": "(examen01_ti_VALVERDE_CALAPI\u00D1A\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T15:37:43.219Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\examen01_ti_VALVERDE_CALAPI\u00D1A\\Class1.cs",
-              "RelativeDocumentMoniker": "examen01_ti_VALVERDE_CALAPI\u00D1A\\Class1.cs",
-              "ToolTip": "C:\\Users\\jhond\\OneDrive\\Desktop\\PROGRAMACION WEB\\examen01_ti_VALVERDE_CALAPI\u00D1A\\examen01_ti_VALVERDE_CALAPI\u00D1A\\Class1.cs",
-              "RelativeToolTip": "examen01_ti_VALVERDE_CALAPI\u00D1A\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T15:36:09.885Z"
+              "WhenOpened": "2025-10-08T15:38:03.458Z",
+              "EditorCaption": ""
             }
           ]
         }

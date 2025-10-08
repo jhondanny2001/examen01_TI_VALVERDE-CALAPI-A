@@ -1,9 +1,16 @@
-﻿namespace _examen01_ti_VALVERDE_CALAPIÑA;
+﻿
+using _examen01_ti_VALVERDE_CALAPIÑA.Application.Services;
+using _examen01_ti_VALVERDE_CALAPIÑA.Domain.Interfaces;
+using _examen01_ti_VALVERDE_CALAPIÑA.Infrastructure.Operaciones;
+using System;
 
-internal class Program
+namespace _examen01_ti_VALVERDE_CALAPIÑA;
+
+    public    class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        
+
     }
 }

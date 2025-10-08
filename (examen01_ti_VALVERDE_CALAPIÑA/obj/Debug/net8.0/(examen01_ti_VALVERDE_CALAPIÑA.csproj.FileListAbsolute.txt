@@ -1,0 +1,15 @@
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\bin\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.exe
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\bin\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.deps.json
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\bin\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.runtimeconfig.json
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\bin\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.dll
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\bin\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.pdb
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.AssemblyInfoInputs.cache
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.AssemblyInfo.cs
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.csproj.CoreCompileInputs.cache
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.sourcelink.json
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.dll
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\refint\(examen01_ti_VALVERDE_CALAPIÑA.dll
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.pdb
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\(examen01_ti_VALVERDE_CALAPIÑA.genruntimeconfig.cache
+C:\Users\jhond\OneDrive\Desktop\PROGRAMACION WEB\examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA\obj\Debug\net8.0\ref\(examen01_ti_VALVERDE_CALAPIÑA.dll

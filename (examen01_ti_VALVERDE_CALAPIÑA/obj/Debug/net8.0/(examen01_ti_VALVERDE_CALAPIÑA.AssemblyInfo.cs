@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("(examen01_ti_VALVERDE_CALAPIÑA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03b8e499b43886c626f9432fda9bde7888e55d39")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8cbe0a50b986d43042fbe9eae85f71b0dd8576ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("(examen01_ti_VALVERDE_CALAPIÑA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("(examen01_ti_VALVERDE_CALAPIÑA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

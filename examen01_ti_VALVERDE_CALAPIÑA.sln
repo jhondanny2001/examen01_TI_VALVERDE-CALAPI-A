@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "examen01_ti_VALVERDE_CALAPIÑA", "examen01_ti_VALVERDE_CALAPIÑA\examen01_ti_VALVERDE_CALAPIÑA.csproj", "{FCDF8C3C-0663-402E-AE7A-A29BA318B859}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "(examen01_ti_VALVERDE_CALAPIÑA", "(examen01_ti_VALVERDE_CALAPIÑA\(examen01_ti_VALVERDE_CALAPIÑA.csproj", "{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCDF8C3C-0663-402E-AE7A-A29BA318B859}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCDF8C3C-0663-402E-AE7A-A29BA318B859}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCDF8C3C-0663-402E-AE7A-A29BA318B859}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCDF8C3C-0663-402E-AE7A-A29BA318B859}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1329C2A6-DCE0-40ED-8405-CA4D2BBD733B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B957C113-73E0-4BB1-82A4-396FE58A7EA3}
+	EndGlobalSection
+EndGlobal

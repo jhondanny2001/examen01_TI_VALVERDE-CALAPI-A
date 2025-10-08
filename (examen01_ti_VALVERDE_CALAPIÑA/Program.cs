@@ -10,7 +10,7 @@ namespace _examen01_ti_VALVERDE_CALAPIÑA;
 {
     static void Main(string[] args)
     {
-
+        //fin del proyecto
         Console.WriteLine("Ingrese número A:");
         string a = Console.ReadLine();
 
